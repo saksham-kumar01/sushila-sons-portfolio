@@ -1,12 +1,28 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import BusinessHeader from "@/components/BusinessHeader";
+import Services from "@/components/Services";
+import Contact from "@/components/Contact";
+import GalleryPlaceholder from "@/components/GalleryPlaceholder";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen">
+      <BusinessHeader />
+      <Services />
+      <GalleryPlaceholder />
+      <Contact />
+      
+      {/* Footer */}
+      <footer className="bg-primary text-primary-foreground py-8">
+        <div className="container mx-auto px-4 text-center">
+          <p className="text-lg font-semibold mb-2">SUSHILA & SONS</p>
+          <p className="text-sm text-primary-foreground/80">
+            Authorized Distributor of Rajshri Plastic Wood Pvt. Ltd.
+          </p>
+          <p className="text-sm text-primary-foreground/60 mt-4">
+            © {new Date().getFullYear()} All rights reserved.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 };
