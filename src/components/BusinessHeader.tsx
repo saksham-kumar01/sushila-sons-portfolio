@@ -2,10 +2,11 @@ import React from "react";
 import { Phone, MapPin } from "lucide-react";
 
 const BusinessHeader = () => {
- 
-  const displayAddress = "Shop no.-188, Mansi Vihar Sec-23 ,Sanjay Nagar ,Ghaziabad-201002";
+  const displayAddress =
+    "SHOP NO.22 & 23, TYAGI MARKET H NO.362, JAGRITI VIHAR SECTOR-23, SANJAY NAGAR, GHAZIABAD-201002";
 
-  const mapDestination = "Mansi Vihar Sec-23 ,Sanjay Nagar ,Ghaziabad-201002";
+  const mapDestination =
+    "JAGRITI VIHAR SECTOR-23, SANJAY NAGAR, GHAZIABAD-201002";
 
   const mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
     mapDestination
@@ -13,7 +14,6 @@ const BusinessHeader = () => {
 
   return (
     <header className="relative bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground overflow-hidden flex flex-col">
-  
       <div className="relative z-20 w-full bg-black/20 backdrop-blur-sm border-b border-white/10">
         <div className="container mx-auto px-4 py-2">
           <div className="flex justify-center md:justify-end">
@@ -28,19 +28,17 @@ const BusinessHeader = () => {
                 <MapPin className="w-4 h-4" />
               </div>
               <span className="border-b border-transparent group-hover:border-white/50 pb-0.5">
-                {displayAddress} 
+                {displayAddress}
               </span>
             </a>
           </div>
         </div>
       </div>
 
-     
       <div className="absolute inset-0 opacity-10 pointer-events-none">
         <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_25%,rgba(255,255,255,.1)_25%,rgba(255,255,255,.1)_50%,transparent_50%,transparent_75%,rgba(255,255,255,.1)_75%,rgba(255,255,255,.1))] bg-[length:60px_60px]"></div>
       </div>
 
-      
       <div className="container mx-auto px-4 py-20 md:py-28 relative z-10 flex-grow flex items-center">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight">
@@ -67,7 +65,6 @@ const BusinessHeader = () => {
         </div>
       </div>
 
-      
       <div className="absolute bottom-0 left-0 right-0 pointer-events-none">
         <svg
           className="w-full h-12 md:h-16 fill-background"
